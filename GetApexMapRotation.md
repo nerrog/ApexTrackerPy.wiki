@@ -32,4 +32,14 @@ Arena_Current_End_Time -> アリーナ(カジュアルマッチ)の現在のマ�
 Arena_Current_End_Time_datetime -> アリーナ(カジュアルマッチ)の現在のマップが終了する時間
 Arena_Current_remainingTimer -> アリーナ(カジュアルマッチ)のマップが切り替わるまでの時間
 
+Arena_Next_Map -> アリーナ(カジュアルマッチ)の次のマップ
+Arena_Next_Start_Time -> アリーナ(カジュアルマッチ)の次のマップが始まる時間(恐らくUNIX TIME)
+Arena_Next_Start_Time_datetime -> アリーナ(カジュアルマッチ)の次のマップが始まる時間
+Arena_Next_End_Time -> アリーナ(カジュアルマッチ)の次のマップが終わる時間(恐らくUNIX TIME)
+Arena_Next_End_Time_datetime -> アリーナ(カジュアルマッチ)の次のマップが終わる時間
+
+Ranked_Current_Map -> バトルロイヤル(ランクマッチ)の現在のマップ
+Ranked_Current_Image -> バトルロイヤル(ランクマッチ)の現在のマップの画像へのURL
+Ranked_next_Map -> バトルロイヤル(ランクマッチ)の次のマップ
+
 ```
