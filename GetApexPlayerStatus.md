@@ -6,6 +6,9 @@ platformには機種名(PC,PS4,X1)が入り、playerNameにはユーザー名(Or
 
 Isuidオプションは任意で、`True`にするとplayerNameをuidで検索することができるようになります。
 
+## APIタイプ
+UNOFFICIAL APEX LEGENDS API
+
 # 戻り値
 ```
 row_json -> 生のjsonデータ
