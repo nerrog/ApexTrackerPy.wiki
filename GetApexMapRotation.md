@@ -42,4 +42,17 @@ Ranked_Current_Map -> バトルロイヤル(ランクマッチ)の現在のマ�
 Ranked_Current_Image -> バトルロイヤル(ランクマッチ)の現在のマップの画像へのURL
 Ranked_next_Map -> バトルロイヤル(ランクマッチ)の次のマップ
 
+ArenaRanked_Current_Map -> アリーナ(ランクマッチ)の現在のマップ
+ArenaRanked_Current_Image -> アリーナ(ランクマッチ)の現在のマップの現在のマップの画像へのURL
+ArenaRanked_Current_Start_Time -> アリーナ(ランクマッチ)の次のマップが始まる時間(恐らくUNIX TIME)
+ArenaRanked_Current_Start_Time_datetime -> アリーナ(ランクマッチ)の次のマップが始まる時間
+ArenaRanked_Current_End_Time -> アリーナ(ランクマッチ)の現在のマップが終了する時間(恐らくUNIX TIME)
+ArenaRanked_Current_End_Time_datetime -> アリーナ(ランクマッチ)の現在のマップが終了する時間
+ArenaRanked_Current_remainingTimer -> アリーナ(ランクマッチ)のマップが切り替わるまでの時間
+
+ArenaRanked_Next_Map -> アリーナ(ランクマッチ)の次のマップ
+ArenaRanked_Next_Start_Time -> アリーナ(ランクマッチ)の次のマップが始まる時間(恐らくUNIX TIME)
+ArenaRanked_Next_Start_Time_datetime -> アリーナ(ランクマッチ)の次のマップが始まる時間
+ArenaRanked_Next_End_Time -> アリーナ(ランクマッチ)の次のマップが終わる時間(恐らくUNIX TIME)
+ArenaRanked_Next_End_Time_datetime -> アリーナ(ランクマッチ)の次のマップが終わる時間
 ```
