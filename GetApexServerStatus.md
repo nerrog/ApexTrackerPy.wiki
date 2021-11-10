@@ -6,6 +6,12 @@ GetApexServerStatus(api_key)
 ## APIタイプ
 UNOFFICIAL APEX LEGENDS API
 
+## 注意
+> 警告
+このAPIからのデータを表示するときは、「https://apexlegendsstatus.com 」へのクリック可能なリンクを配置するか、「Data fromapexlegendsstatus.com」などのメッセージを表示する必要があります。そうしないと、キーが一時停止される場合があります。
+
+>[Documentation](https://apexlegendsapi.com/documentation.php#buttons-section)から引用
+
 # 戻り値
 ```
 row_json -> 生のjsonデータ
