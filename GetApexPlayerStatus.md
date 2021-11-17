@@ -2,12 +2,17 @@
 ```py
 GetApexPlayerStatus(api_key, platform, playerName, *Isuid)
 ```
-platformには機種名(PC,PS4,X1)が入り、playerNameにはユーザー名(Originユーザー名)が入ります。
+platformには機種名(PC,PS4,X1,SWITCH)が入り、playerNameにはユーザー名(Originユーザー名)が入ります。
 
 Isuidオプションは任意で、`True`にするとplayerNameをuidで検索することができるようになります。
 
 ## APIタイプ
 UNOFFICIAL APEX LEGENDS API
+
+## 注意
+Nintendo Switchを指定する場合はプレイヤーネームでは取得できません。[Apex Legends Clubs stats](https://apexlegendsstatus.com/clubs)のクラブ一覧のURLからUIDを取得してUIDを関数のオプションに渡します。
+
+Club APIがいずれ開放されると思うのでそこからUIDを取得できると良いかなと思っています。
 
 # 戻り値
 ```
