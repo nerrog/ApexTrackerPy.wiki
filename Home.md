@@ -6,6 +6,11 @@ ApexTrackerPyWikiへようこそ
 # ApexTrackerPyとは
 ApexTrackerPyは[UNOFFICIAL APEX LEGENDS API](https://apexlegendsapi.com/)と[Apex Legends API - Tracker Network APIs for Developers](https://tracker.gg/developers/docs/titles/apex)の2つのAPIをラップしてPythonで簡単に使えるようにしたものです
 
+# はじめに読むもの
+* [APIについて](About-the-Library)
+* [APIキーの取得](Get-API-Key)
+
+
 # 解説記事
 [ApexLegendsの戦歴をPythonで取得してみよう](https://qiita.com/nerrog/items/46ea5d814a4099d160e5)
 
