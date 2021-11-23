@@ -13,3 +13,9 @@
 
 また、APIの全ての値をラップできていないところがあるため、その場合は`戻り値.row_json`で生のjsonを取りだすことができます。
 `row_json`はdict型と同じように値を取り出すことができます。
+
+# 言語について
+`ApexTracerPy.LANG = "ja-JP"`
+
+とするように言語を変更することができます
+[対応言語一覧](https://github.com/nerrog/ApexTrackerPy/tree/master/ApexTrackerPy/lang)から対応している言語を見つけることができます
