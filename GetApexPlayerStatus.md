@@ -32,4 +32,11 @@ Player_status -> プレイヤーステータスに関する情報のjsonデー�
 legends_json -> レジェンドごとのjsonデータ
 total_kill -> トータルキル数
 total_damage -> トータルダメージ数
+lobbyState -> ロビーの状態
+IsOnline -> オンラインか
+IsInGame -> ゲーム内か
+canJoin -> 参加可能か
+PartyFull -> パーティーがいっぱいか
+Selected_legend -> 選択中のレジェンド
+CurrentState -> 現在の状態
 ```
