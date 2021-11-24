@@ -19,3 +19,8 @@
 
 とするように言語を変更することができます
 [対応言語一覧](https://github.com/nerrog/ApexTrackerPy/tree/master/ApexTrackerPy/lang)から対応している言語を見つけることができます
+
+## 言語ファイルのプリロード
+`pre_load_lang("言語名")`
+で言語ファイルを事前にメモリにロードしておくことができます。
+言語名の指定が無い場合は`ApexTracerPy.LANG`の値が使用されます
